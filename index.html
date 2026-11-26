@@ -351,6 +351,12 @@
     <h2>Projects</h2>
 
     <div class="project">
+      <div class="project-title"><a href="https://github.com/tfs6492/mlms-on-seda" target="_blank" rel="noopener">Charter and Traditional Public Schools in a Multilevel Frame<i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+      <div class="project-meta">Fall 2026 — individual project (Multi-Level Modeling)</div>
+      <p>Joined four SEDA 6.0 files into a dataset of 54,074 U.S. public schools (2,998 charters) nested in 11,569 districts and 51 states, and fit multilevel models of school learning rates on a NAEP-linked grade-level scale. About 80% of the variance sits within districts, and the within-district charter gap shrinks from +0.085 to +0.043 grade levels once school composition is controlled. Poverty, grade span, and district SES relate to learning rates differently in charters: the poverty slope is about half as steep (−0.12 vs. −0.23). To check robustness to noisy small-school estimates and outliers, I taught myself Bayesian modeling in brms and refit with Student-t errors and the reported standard errors. The signs held, though the grade-span interaction was no longer distinguishable from zero.</p>
+    </div>
+
+    <div class="project">
       <div class="project-title"><a href="https://github.com/tfs6492/nys-ela-llm-eval" target="_blank" rel="noopener">Are NYS ELA Test Reading Passages Robust to LLM Scrutiny?<i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
       <div class="project-meta">Spring 2026 — with Howell Lu &amp; Ruiting Shen</div>
       <p>Tested whether the grade level of 182 released NYS ELA reading passages (grades 3–8) can be recovered by two Gemini models and by a Random Forest trained on readability features (Flesch-Kincaid, Dale-Chall, CTTR). Both LLMs compressed toward the middle of the scale, underestimating grade 6–8 passages, and extended reasoning didn't change that. The Random Forest had the lowest RMSE (1.05 vs. 1.58 and 1.64) but overestimated lower grades and flattened at the top, suggesting the quantitative complexity signal does not cleanly stratify by grade.</p>
