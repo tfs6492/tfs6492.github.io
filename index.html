@@ -351,6 +351,18 @@
     <h2>Projects</h2>
 
     <div class="project">
+      <div class="project-title"><a href="https://github.com/tfs6492/silicon-causal-lang" target="_blank" rel="noopener">LLMs “Learn” More from Causal Instruction than Students but Struggle with Inconsistency<i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+      <div class="project-meta">Fall 2026 — individual project</div>
+      <p>Replicated Hill et al.'s (2024) randomized experiment on causal language in statistics instruction using silicon sampling. Five LLMs (Claude Haiku 5.5, Gemini 3.8 Flash, DeepSeek V4.1 Flash, Mistral Small 4, and Qwen4 35B A3B run locally) each answered the original survey as one of 1,137 students, using that student's covariates, randomized wording and semester wave. Bayesian multilevel models in brms reproduced the students' result: reading “caused” instead of “skeptics argue” raised causal attribution by 8–10 points. Every LLM moved in the same direction but mostly far more strongly (11–48 points). The models reacted mainly to the word “caused”, while students reacted mainly to the vignette topic. Only Haiku 5.5 ended close to the human results, and LLM answers correlated just 0.13–0.38 with the answers of the students they stood in for.</p>
+    </div>
+
+    <div class="project">
+      <div class="project-title"><a href="https://github.com/tfs6492/reddit-data-center-discourse" target="_blank" rel="noopener">How Has Reddit Talked About Data Centers Since 2020?<i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+      <div class="project-meta">Fall 2026 — with Chuyuan Ma &amp; Genie Kwak</div>
+      <p>Labeled 92,735 Reddit comments from 342 threads (2020–2026) for stance, 13 reasons, geographic framing and familiarity with three LLMs (Claude Haiku 5.5, MiMo-V2.6-Flash, Muse Ember 1.1), validated against a 400-comment gold set. Treating each model's labels as one imputation, I fit Bayesian multilevel logits in brms with Student-t random effects and pooled them with Rubin's rules. The unfavorable share of stance-bearing comments rose from 22.5% (2020–23) to 44.8% (2025–26), and comments about a specific local facility had 1.79× the odds of being unfavorable. A random forest on majority-vote labels ranked the reasons almost identically (rank correlation 0.97).</p>
+    </div>
+
+    <div class="project">
       <div class="project-title"><a href="https://github.com/tfs6492/mlms-on-seda" target="_blank" rel="noopener">Charter and Traditional Public Schools in a Multilevel Frame<i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
       <div class="project-meta">Fall 2026 — individual project</div>
       <p>Joined four SEDA 6.0 files into a dataset of 54,074 U.S. public schools (2,998 charters) in 11,569 districts, and fit multilevel models of learning rates (grade levels of growth per grade). About 80% of the variance lies within districts, and the within-district charter advantage shrinks from +0.085 to +0.043 once composition is controlled. The poverty slope is about half as steep in charters (−0.12 vs. −0.23). I taught myself brms to refit with Student-t errors and reported standard errors: the signs held, and net of sampling error, charters stayed ~1.2× as variable as traditional public schools within districts.</p>
@@ -406,18 +418,6 @@
 
     <div class="item">
       <div class="item-header">
-        <span class="item-role">President</span>
-        <span class="item-dates">Sep 2026 – Present</span>
-      </div>
-      <div class="item-org">Society for Statistics Students — NYU Steinhardt</div>
-      <ul>
-        <li>Co-founded the <a href="https://nyu-statistics-club.vercel.app/portfolio-projects" target="_blank" rel="noopener">Portfolio Projects Initiative</a>, an independent, student-run research program pairing A3SR Master's students with partner organizations on projects in commercial analytics, data journalism, and AI.</li>
-        <li>Recruited student applicants, organized the research timeline and GitHub publishing model, and currently lead a research team.</li>
-      </ul>
-    </div>
-
-    <div class="item">
-      <div class="item-header">
         <span class="item-role">Independent Study Researcher</span>
         <span class="item-dates">May – Jul 2026</span>
       </div>
@@ -431,6 +431,18 @@
 
     <div class="item">
       <div class="item-header">
+        <span class="item-role">President</span>
+        <span class="item-dates">Sep 2026 – Present</span>
+      </div>
+      <div class="item-org">Society for Statistics Students — NYU Steinhardt</div>
+      <ul>
+        <li>Co-founded the <a href="https://nyu-statistics-club.vercel.app/portfolio-projects" target="_blank" rel="noopener">Portfolio Projects Initiative</a>, an independent, student-run research program pairing A3SR Master's students with partner organizations on projects in commercial analytics, data journalism, and AI.</li>
+        <li>Recruited student applicants, organized the research timeline and GitHub publishing model, and currently lead a research team.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
         <span class="item-role">ARAC Tutor</span>
         <span class="item-dates">Oct 2025 – Present</span>
       </div>
@@ -438,7 +450,7 @@
       <ul>
         <li>Increased Mathematics and English scores in a 5th-grade classroom by providing embedded tutoring and developing original materials.</li>
         <li>Led targeted interventions for English learners, leveraging Spanish and Russian proficiency while acquiring functional Mandarin on the job to communicate instructions and bridge language gaps.</li>
-        <li>Applied graduate-level statistics to analyze student assessment data, identifying patterns of need and informing differentiated instruction.</li>
+        <li>Informed differentiated instruction and test review by applying graduate-level statistics to student assessment data, delivering actionable visualizations to supervising teachers.</li>
       </ul>
     </div>
 
@@ -449,8 +461,8 @@
       </div>
       <div class="item-org">Consulate-General of the Republic of Poland — New York</div>
       <ul>
-        <li>Researched Polish business activities and diplomatic events, organizing findings into Excel reports and databases for consular staff.</li>
-        <li>Synthesized legal documents in Polish for consular proceedings.</li>
+        <li>Organized research on Polish business activities and industry-specific expositions into Excel reports and databases cited by Vice-Consuls in meetings with business stakeholders.</li>
+        <li>Synthesized legal documents in Polish for consular proceedings, summarizing 30+ page filings into 1-page briefs.</li>
         <li>Supported Polish-language citizenship and documentation interviews, guiding diaspora applicants in Ukrainian and Russian.</li>
       </ul>
     </div>
@@ -507,6 +519,11 @@
 
     <h2>Skills</h2>
 
+    <div class="skill-label">Tools</div>
+    <div class="skill-row">
+      <span>Microsoft Suite <em>· Excel, PowerPoint, Word</em></span><span>Google Workspace <em>· Docs, Sheets, Drive</em></span><span>Slack</span>
+    </div>
+
     <div class="skill-label">Programming</div>
     <div class="skill-row">
       <span>R <em>· advanced</em></span><span>SQL <em>· proficient</em></span><span>Python <em>· beginner</em></span>
@@ -514,7 +531,7 @@
 
     <div class="skill-label">Development Environment</div>
     <div class="skill-row">
-      <span>Git</span><span>CLI</span><span>RStudio</span><span>Zed</span><span>Claude Code</span><span>Google Antigravity</span><span>Hermes Agent</span><span>Pi Agent</span>
+      <span>Git</span><span>CLI</span><span>RStudio</span><span>Zed</span><span>Claude Code</span><span>Google Antigravity</span><span>Mistral Vibe</span><span>Hermes Agent</span><span>Pi Agent</span>
     </div>
 
     <div class="skill-label">Local LLM Stack</div>
